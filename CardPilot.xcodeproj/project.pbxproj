@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000050 /* CardPilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000080 /* CardPilotApp.swift */; };
+		A00000000000000000000051 /* DomainEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000081 /* DomainEnums.swift */; };
+		A00000000000000000000052 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000082 /* Card.swift */; };
+		A00000000000000000000053 /* RewardRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000083 /* RewardRule.swift */; };
+		A00000000000000000000054 /* Offer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000084 /* Offer.swift */; };
+		A00000000000000000000055 /* Benefit.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000085 /* Benefit.swift */; };
+		A00000000000000000000056 /* PointValuation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000086 /* PointValuation.swift */; };
+		A00000000000000000000057 /* PurchaseContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000087 /* PurchaseContext.swift */; };
+		A00000000000000000000058 /* RecommendationResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000088 /* RecommendationResult.swift */; };
+		A00000000000000000000059 /* RecommendationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000089 /* RecommendationEngine.swift */; };
+		A0000000000000000000005A /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000008A /* SampleData.swift */; };
+		A0000000000000000000005B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000008B /* ContentView.swift */; };
+		A0000000000000000000005C /* RecommendationListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000008C /* RecommendationListViewModel.swift */; };
+		A0000000000000000000005D /* CurrencyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000008D /* CurrencyFormatter.swift */; };
+		A0000000000000000000005E /* Date+Presets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000008E /* Date+Presets.swift */; };
+		A0000000000000000000005F /* RecommendationEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000008F /* RecommendationEngineTests.swift */; };
+		A00000000000000000000060 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00000000000000000000090 /* XCTest.framework */; };
+		A00000000000000000000061 /* SampleDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000091 /* SampleDataSeeder.swift */; };
+		A00000000000000000000062 /* AnnualFeeAdvisor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000092 /* AnnualFeeAdvisor.swift */; };
+		A00000000000000000000063 /* BestCardCalculatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000093 /* BestCardCalculatorViewModel.swift */; };
+		A00000000000000000000064 /* String+Blank.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000094 /* String+Blank.swift */; };
+		A00000000000000000000065 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000095 /* AppTab.swift */; };
+		A00000000000000000000066 /* BestCardCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000096 /* BestCardCalculatorView.swift */; };
+		A00000000000000000000067 /* CardListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000097 /* CardListView.swift */; };
+		A00000000000000000000068 /* CardDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000098 /* CardDetailView.swift */; };
+		A00000000000000000000069 /* CardEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000099 /* CardEditorView.swift */; };
+		A0000000000000000000006A /* RewardRuleEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000009A /* RewardRuleEditorView.swift */; };
+		A0000000000000000000006B /* OfferListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000009B /* OfferListView.swift */; };
+		A0000000000000000000006C /* OfferEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000009C /* OfferEditorView.swift */; };
+		A0000000000000000000006D /* AnnualFeeDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000009D /* AnnualFeeDashboardView.swift */; };
+		A0000000000000000000006E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000009E /* SettingsView.swift */; };
+		A0000000000000000000006F /* PointValuationEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000009F /* PointValuationEditorView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00000000000000000000043 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000020;
+			remoteInfo = CardPilot;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000022 /* CardPilot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CardPilot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000023 /* CardPilotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CardPilotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000080 /* CardPilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardPilotApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000081 /* DomainEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainEnums.swift; sourceTree = "<group>"; };
+		A00000000000000000000082 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		A00000000000000000000083 /* RewardRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardRule.swift; sourceTree = "<group>"; };
+		A00000000000000000000084 /* Offer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Offer.swift; sourceTree = "<group>"; };
+		A00000000000000000000085 /* Benefit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Benefit.swift; sourceTree = "<group>"; };
+		A00000000000000000000086 /* PointValuation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointValuation.swift; sourceTree = "<group>"; };
+		A00000000000000000000087 /* PurchaseContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseContext.swift; sourceTree = "<group>"; };
+		A00000000000000000000088 /* RecommendationResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationResult.swift; sourceTree = "<group>"; };
+		A00000000000000000000089 /* RecommendationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationEngine.swift; sourceTree = "<group>"; };
+		A0000000000000000000008A /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		A0000000000000000000008B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A0000000000000000000008C /* RecommendationListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationListViewModel.swift; sourceTree = "<group>"; };
+		A0000000000000000000008D /* CurrencyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyFormatter.swift; sourceTree = "<group>"; };
+		A0000000000000000000008E /* Date+Presets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Presets.swift"; sourceTree = "<group>"; };
+		A0000000000000000000008F /* RecommendationEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationEngineTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000090 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = System/Library/Frameworks/XCTest.framework; sourceTree = SDKROOT; };
+		A00000000000000000000091 /* SampleDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataSeeder.swift; sourceTree = "<group>"; };
+		A00000000000000000000092 /* AnnualFeeAdvisor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnualFeeAdvisor.swift; sourceTree = "<group>"; };
+		A00000000000000000000093 /* BestCardCalculatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestCardCalculatorViewModel.swift; sourceTree = "<group>"; };
+		A00000000000000000000094 /* String+Blank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Blank.swift"; sourceTree = "<group>"; };
+		A00000000000000000000095 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		A00000000000000000000096 /* BestCardCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestCardCalculatorView.swift; sourceTree = "<group>"; };
+		A00000000000000000000097 /* CardListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardListView.swift; sourceTree = "<group>"; };
+		A00000000000000000000098 /* CardDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardDetailView.swift; sourceTree = "<group>"; };
+		A00000000000000000000099 /* CardEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardEditorView.swift; sourceTree = "<group>"; };
+		A0000000000000000000009A /* RewardRuleEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardRuleEditorView.swift; sourceTree = "<group>"; };
+		A0000000000000000000009B /* OfferListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferListView.swift; sourceTree = "<group>"; };
+		A0000000000000000000009C /* OfferEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferEditorView.swift; sourceTree = "<group>"; };
+		A0000000000000000000009D /* AnnualFeeDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnualFeeDashboardView.swift; sourceTree = "<group>"; };
+		A0000000000000000000009E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A0000000000000000000009F /* PointValuationEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointValuationEditorView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000025 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000028 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000060 /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000005 /* CardPilot */,
+				A0000000000000000000000C /* CardPilotTests */,
+				A00000000000000000000004 /* Frameworks */,
+				A00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000022 /* CardPilot.app */,
+				A00000000000000000000023 /* CardPilotTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000004 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000090 /* XCTest.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000005 /* CardPilot */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000080 /* CardPilotApp.swift */,
+				A00000000000000000000006 /* Models */,
+				A00000000000000000000007 /* Services */,
+				A00000000000000000000008 /* SeedData */,
+				A00000000000000000000009 /* Views */,
+				A0000000000000000000000A /* ViewModels */,
+				A0000000000000000000000B /* Utilities */,
+			);
+			path = CardPilot;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000081 /* DomainEnums.swift */,
+				A00000000000000000000082 /* Card.swift */,
+				A00000000000000000000083 /* RewardRule.swift */,
+				A00000000000000000000084 /* Offer.swift */,
+				A00000000000000000000085 /* Benefit.swift */,
+				A00000000000000000000086 /* PointValuation.swift */,
+				A00000000000000000000087 /* PurchaseContext.swift */,
+				A00000000000000000000088 /* RecommendationResult.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000089 /* RecommendationEngine.swift */,
+				A00000000000000000000091 /* SampleDataSeeder.swift */,
+				A00000000000000000000092 /* AnnualFeeAdvisor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000008 /* SeedData */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000008A /* SampleData.swift */,
+			);
+			path = SeedData;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000009 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000095 /* AppTab.swift */,
+				A0000000000000000000008B /* ContentView.swift */,
+				A00000000000000000000096 /* BestCardCalculatorView.swift */,
+				A00000000000000000000097 /* CardListView.swift */,
+				A00000000000000000000098 /* CardDetailView.swift */,
+				A00000000000000000000099 /* CardEditorView.swift */,
+				A0000000000000000000009A /* RewardRuleEditorView.swift */,
+				A0000000000000000000009B /* OfferListView.swift */,
+				A0000000000000000000009C /* OfferEditorView.swift */,
+				A0000000000000000000009D /* AnnualFeeDashboardView.swift */,
+				A0000000000000000000009E /* SettingsView.swift */,
+				A0000000000000000000009F /* PointValuationEditorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A0000000000000000000000A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000008C /* RecommendationListViewModel.swift */,
+				A00000000000000000000093 /* BestCardCalculatorViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A0000000000000000000000B /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000008D /* CurrencyFormatter.swift */,
+				A0000000000000000000008E /* Date+Presets.swift */,
+				A00000000000000000000094 /* String+Blank.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A0000000000000000000000C /* CardPilotTests */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000008F /* RecommendationEngineTests.swift */,
+			);
+			path = CardPilotTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000020 /* CardPilot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000033 /* Build configuration list for PBXNativeTarget "CardPilot" */;
+			buildPhases = (
+				A00000000000000000000024 /* Sources */,
+				A00000000000000000000025 /* Frameworks */,
+				A00000000000000000000026 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CardPilot;
+			productName = CardPilot;
+			productReference = A00000000000000000000022 /* CardPilot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000021 /* CardPilotTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000034 /* Build configuration list for PBXNativeTarget "CardPilotTests" */;
+			buildPhases = (
+				A00000000000000000000027 /* Sources */,
+				A00000000000000000000028 /* Frameworks */,
+				A00000000000000000000029 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A00000000000000000000044 /* PBXTargetDependency */,
+			);
+			name = CardPilotTests;
+			productName = CardPilotTests;
+			productReference = A00000000000000000000023 /* CardPilotTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A00000000000000000000020 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A00000000000000000000021 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = A00000000000000000000020;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000032 /* Build configuration list for PBXProject "CardPilot" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000002;
+			productRefGroup = A00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000020 /* CardPilot */,
+				A00000000000000000000021 /* CardPilotTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000026 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000029 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000024 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000050 /* CardPilotApp.swift in Sources */,
+				A00000000000000000000051 /* DomainEnums.swift in Sources */,
+				A00000000000000000000052 /* Card.swift in Sources */,
+				A00000000000000000000053 /* RewardRule.swift in Sources */,
+				A00000000000000000000054 /* Offer.swift in Sources */,
+				A00000000000000000000055 /* Benefit.swift in Sources */,
+				A00000000000000000000056 /* PointValuation.swift in Sources */,
+				A00000000000000000000057 /* PurchaseContext.swift in Sources */,
+				A00000000000000000000058 /* RecommendationResult.swift in Sources */,
+				A00000000000000000000059 /* RecommendationEngine.swift in Sources */,
+				A0000000000000000000005A /* SampleData.swift in Sources */,
+				A0000000000000000000005B /* ContentView.swift in Sources */,
+				A0000000000000000000005C /* RecommendationListViewModel.swift in Sources */,
+				A0000000000000000000005D /* CurrencyFormatter.swift in Sources */,
+				A0000000000000000000005E /* Date+Presets.swift in Sources */,
+				A00000000000000000000061 /* SampleDataSeeder.swift in Sources */,
+				A00000000000000000000062 /* AnnualFeeAdvisor.swift in Sources */,
+				A00000000000000000000063 /* BestCardCalculatorViewModel.swift in Sources */,
+				A00000000000000000000064 /* String+Blank.swift in Sources */,
+				A00000000000000000000065 /* AppTab.swift in Sources */,
+				A00000000000000000000066 /* BestCardCalculatorView.swift in Sources */,
+				A00000000000000000000067 /* CardListView.swift in Sources */,
+				A00000000000000000000068 /* CardDetailView.swift in Sources */,
+				A00000000000000000000069 /* CardEditorView.swift in Sources */,
+				A0000000000000000000006A /* RewardRuleEditorView.swift in Sources */,
+				A0000000000000000000006B /* OfferListView.swift in Sources */,
+				A0000000000000000000006C /* OfferEditorView.swift in Sources */,
+				A0000000000000000000006D /* AnnualFeeDashboardView.swift in Sources */,
+				A0000000000000000000006E /* SettingsView.swift in Sources */,
+				A0000000000000000000006F /* PointValuationEditorView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0000000000000000000005F /* RecommendationEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00000000000000000000044 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00000000000000000000020 /* CardPilot */;
+			targetProxy = A00000000000000000000043 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000035 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00000000000000000000036 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A00000000000000000000037 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CardPilot;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CardPilot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A00000000000000000000038 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CardPilot;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CardPilot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		A00000000000000000000039 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/Frameworks",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CardPilotTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardPilot.app/CardPilot";
+				TEST_TARGET_NAME = CardPilot;
+			};
+			name = Debug;
+		};
+		A0000000000000000000003A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@loader_path/Frameworks",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.CardPilotTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardPilot.app/CardPilot";
+				TEST_TARGET_NAME = CardPilot;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000032 /* Build configuration list for PBXProject "CardPilot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000035 /* Debug */,
+				A00000000000000000000036 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000033 /* Build configuration list for PBXNativeTarget "CardPilot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000037 /* Debug */,
+				A00000000000000000000038 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000034 /* Build configuration list for PBXNativeTarget "CardPilotTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000039 /* Debug */,
+				A0000000000000000000003A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,22 @@
+.DS_Store
+.build/
+DerivedData/
+*.swp
+*.swo
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# SwiftPM
+.swiftpm/
+Package.resolved
+
+# SwiftData / app data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Logs
+*.log
